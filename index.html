@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Политика конфиденциальности — Замер</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f8fa;
+      --card: #ffffff;
+      --text: #141a22;
+      --muted: #526071;
+      --border: #dce3ea;
+      --accent: #007b8f;
+      --badge-bg: #e6f7fa;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0c1015;
+        --card: #141a22;
+        --text: #eef2f6;
+        --muted: #9aa7b8;
+        --border: #263140;
+        --accent: #00e5ff;
+        --badge-bg: #10242c;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+    header {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 16px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.65rem;
+      line-height: 1.25;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin: 0;
+    }
+    .summary {
+      background: var(--badge-bg);
+      border: 1px solid var(--accent);
+      border-radius: 14px;
+      padding: 16px 20px;
+      margin-bottom: 16px;
+    }
+    .summary strong {
+      display: block;
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 24px;
+      margin-bottom: 14px;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1.12rem;
+      color: var(--accent);
+    }
+    p { margin: 0 0 10px; }
+    p:last-child { margin-bottom: 0; }
+    ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+    li { margin-bottom: 6px; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 8px;
+      font-size: 0.94rem;
+    }
+    th, td {
+      text-align: left;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th {
+      background: rgba(127, 127, 127, 0.08);
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.88em;
+      padding: 2px 5px;
+      border-radius: 4px;
+      background: rgba(127, 127, 127, 0.12);
+    }
+    a {
+      color: var(--accent);
+    }
+    .contact-note {
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Политика конфиденциальности приложения «Замер»</h1>
+      <p class="meta">
+        Пакет приложения: <code>com.zamerapp.zamerapp</code> &nbsp;•&nbsp;
+        Дата актуальной редакции: 02.12.2026
+      </p>
+    </header>
+
+    <div class="summary">
+      <strong>Offline-first • Без рекламы, трекеров и серверов сбора данных</strong>
+      Фотографии, голосовые команды, чертежи и отчёты PDF обрабатываются локально на вашем устройстве. Геолокация и обращение к OpenStreetMap выполняются только при явном нажатии кнопки «Определить место».
+    </div>
+
+    <section>
+      <h2>1. Общие положения</h2>
+      <p>
+        Мобильное приложение <strong>«Замер»</strong> предназначено для фотофиксации поверхностей, автоматического определения границ, ручного и голосового ввода размеров и экспорта чертежей в форматах JPEG и PDF.
+      </p>
+      <p>
+        Приложение спроектировано по принципу <strong>Offline-first</strong>: все алгоритмы компьютерного зрения (OpenCV), геометрические расчёты, голосовое распознавание на устройстве и генерация отчётов выполняются непосредственно на вашем устройстве.
+      </p>
+    </section>
+
+    <section>
+      <h2>2. Какие данные не собираются и когда используется сеть</h2>
+      <ul>
+        <li>Мы <strong>не собираем, не продаём и не храним</strong> на собственных серверах разработчика фотографии, чертежи, введённые размеры, названия папок и объектов, профиль/логотип компании, голосовые команды или персональные данные.</li>
+        <li>В приложении отсутствуют рекламные SDK, внешние системы аналитики, трекеры и облачная обработка ИИ.</li>
+        <li>Сетевые запросы (<code>android.permission.INTERNET</code>, исключительно по защищённому протоколу <strong>HTTPS</strong>) выполняются <strong>только</strong> при явном нажатии пользователем кнопки <strong>«Определить место»</strong>: текущие GPS-координаты передаются в открытый геосервис <strong>OpenStreetMap</strong> (<code>nominatim.openstreetmap.org</code> и <code>overpass-api.de</code>) исключительно для определения адреса и ближайших организаций. Данные передаются разово (ephemerally) и сохраняются только локально в проекте на вашем устройстве.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>3. Разрешения устройства и цели использования</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Разрешение / датчик</th>
+            <th>Цель использования</th>
+            <th>Передача в сеть</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>CAMERA</code>, <code>FLASHLIGHT</code></td>
+            <td>Фотосъёмка поверхностей и управление вспышкой по действию пользователя.</td>
+            <td>Нет</td>
+          </tr>
+          <tr>
+            <td><code>RECORD_AUDIO</code></td>
+            <td>Опциональный голосовой ввод размеров через системный офлайн-движок Android (on-device <code>SpeechRecognizer</code>); аудиозапись не сохраняется на диск.</td>
+            <td>Нет</td>
+          </tr>
+          <tr>
+            <td><code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code></td>
+            <td>Запрашиваются только по нажатию «Определить место» в параметрах замера для записи GPS-координат объекта и (при наличии интернета) подбора адреса и ближайшей организации.</td>
+            <td>Только при нажатии «Определить место» (HTTPS → OpenStreetMap)</td>
+          </tr>
+          <tr>
+            <td><code>INTERNET</code></td>
+            <td>Запросы по HTTPS к API OpenStreetMap (Nominatim / Overpass) для обратного геокодирования по команде пользователя.</td>
+            <td>Только при нажатии «Определить место»</td>
+          </tr>
+          <tr>
+            <td>Акселерометр и гироскоп</td>
+            <td>Визуальный уровень горизонта, автоповорот и оценка углов перспективы (<code>pitch</code>, <code>roll</code> хранятся только локально в файле проекта <code>project.json</code>).</td>
+            <td>Нет</td>
+          </tr>
+          <tr>
+            <td>Галерея / <code>MediaStore</code> / <code>READ_EXTERNAL_STORAGE</code>, <code>WRITE_EXTERNAL_STORAGE</code> (Android ≤ 9)</td>
+            <td>Импорт выбранных пользователем фотографий и логотипа компании, сохранение экспортных JPEG-чертежей и PDF-отчётов.</td>
+            <td>Нет</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>4. Локальное хранение и удаление данных</h2>
+      <p>
+        Все данные проектов (оригинальное фото, файл проекта <code>project.json</code>, локальный индекс SQLite <code>zamer_index.db</code>, опционально заполненные данные профиля/компании, загруженный логотип и настройки штампа) хранятся исключительно в памяти вашего устройства.
+      </p>
+      <p>
+        Системное резервное копирование <strong>Android Auto Backup</strong> отключено (<code>allowBackup="false"</code>), поэтому данные замеров не синхронизируются автоматически с Google Drive.
+      </p>
+      <p>
+        Вы можете в любой момент удалить отдельный замер, папку или загруженный логотип внутри приложения, либо полностью удалить все данные приложения через настройки Android при удалении приложения.
+      </p>
+    </section>
+
+    <section>
+      <h2>5. Передача файлов по инициативе пользователя</h2>
+      <p>
+        Экспортные JPEG-чертежи и многостраничные PDF-отчёты передаются в сторонние приложения (мессенджеры, почту, облачные диски) только при явном выборе пользователем команды <strong>«Поделиться» / «Отправить PDF»</strong> через стандартное системное меню Android. Дальнейшая обработка переданных файлов регулируется политикой выбранного получателя.
+      </p>
+    </section>
+
+    <section>
+      <h2>6. Модель распространения и сторонние атрибуции</h2>
+      <p>
+        Версия 1.0.0 распространяется бесплатно и не содержит рекламы или встроенных покупок. В будущих коммерческих версиях дополнительные функции брендирования и отчётности (а также опциональное облачное резервное копирование) могут оформляться через официальную систему <strong>Google Play Billing</strong>; при этом платёжные данные обрабатываются исключительно Google Play и не передаются приложению.
+      </p>
+      <p>
+        Данные адресов и объектов при определении местоположения предоставляются <strong>© OpenStreetMap contributors</strong> по лицензии <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">ODbL 1.0</a>.
+      </p>
+    </section>
+
+    <section>
+      <h2>7. Конфиденциальность детей</h2>
+      <p>
+        Приложение является инструментом для полевых замеров и не предназначено для сбора персональных данных пользователей любого возраста, включая детей младше 13 лет.
+      </p>
+    </section>
+
+    <section>
+      <h2>8. Изменения политики и контакты</h2>
+      <p>
+        Актуальная редакция Политики конфиденциальности всегда доступна внутри приложения (<strong>Настройки → Политика конфиденциальности</strong>) и по этой ссылке.
+      </p>
+      <p class="contact-note">
+        По вопросам конфиденциальности обращайтесь к разработчику:
+        <a href="mailto:ds.bekenov@gmail.com"><strong>ds.bekenov@gmail.com</strong></a>
+      </p>
+    </section>
+  </main>
+</body>
+</html>
